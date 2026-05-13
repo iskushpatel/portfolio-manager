@@ -1,0 +1,50 @@
+[
+  {
+    "loan_id": 1008,
+    "action": "reject",
+    "comment": "1008",
+    "autonomy_level": "low",
+    "risk_score": 0.7732,
+    "created_at": "2026-05-09T10:56:26.655768"
+  },
+  {
+    "loan_id": 1011,
+    "action": "reject",
+    "comment": "",
+    "autonomy_level": "low",
+    "risk_score": 0.9667,
+    "created_at": "2026-05-09T10:58:08.975737"
+  },
+  {
+    "loan_id": 1009,
+    "action": "approve",
+    "comment": "1009",
+    "autonomy_level": "low",
+    "risk_score": 0.8282,
+    "created_at": "2026-05-09T10:58:21.238861"
+  },
+  {
+    "loan_id": 1008,
+    "action": "approve",
+    "comment": "1008",
+    "autonomy_level": "low",
+    "risk_score": 0.7732,
+    "created_at": "2026-05-13T11:49:49.260836Z"
+  },
+  {
+    "loan_id": 1008,
+    "action": "reject",
+    "comment": "1008",
+    "autonomy_level": "high",
+    "risk_score": 0.7732,
+    "created_at": "2026-05-13T11:58:02.451977Z"
+  },
+  {
+    "loan_id": 1008,
+    "action": "reject",
+    "comment": "1008",
+    "autonomy_level": "high",
+    "risk_score": 0.7732,
+    "created_at": "2026-05-13T11:58:18.245747Z"
+  }
+]

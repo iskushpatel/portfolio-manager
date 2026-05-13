@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn
+langgraph
+python-dotenv
+requests
+pytest
